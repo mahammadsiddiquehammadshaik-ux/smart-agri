@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "SMART AGRI",
+    "slug": "smart-agri",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#06110B"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#06110B"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
